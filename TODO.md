@@ -1,0 +1,3 @@
+- [x] Add low-opacity house background overlay behind the “Value props” middle area on the home page (`src/routes/index.tsx`)
+- [x] Ensure overlay is absolutely positioned behind content (z-index) and doesn’t reduce readability
+- [x] Verify by running/building and checking the homepage rendering
